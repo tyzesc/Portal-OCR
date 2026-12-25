@@ -1,6 +1,6 @@
 {
     "name": "潑頭天眼通",
-    "description": "基於 Tesseract 與 Marvinj 之模糊影像辨識，自動填入學務系統驗證碼。",
+    "description": "自動填入元智大學 Portal 的帳號密碼，並可選擇自動登入。",
     "version": "1.4",
     "manifest_version": 2,
     "browser_action": {
@@ -13,7 +13,7 @@
     },
     "content_scripts": [{
         "matches": ["https://*.yzu.edu.tw/*"],
-        "js": ["marvinj-1.0.min.js", "tesseract.min.js", "content.js"]
+        "js": ["content.js"]
     }],
     "background": {
         "scripts": ["background.js"],
