@@ -1,5 +1,7 @@
 # [Node.js] Portal 驗證碼辨識 Tesseract + GraphicsMagick
 
+> **注意：** Portal 登入頁面已不再使用圖形驗證碼，因此 `main.js` 已無法取得驗證碼圖片，僅保留作為 OCR 範例。Chrome 擴充功能仍可自動填入帳號密碼。
+
 ## 環境設定
 
 - Ubuntu 16.04
